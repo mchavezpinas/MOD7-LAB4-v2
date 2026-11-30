@@ -1,8 +1,7 @@
-version: "1.0.0"
 openapi: 3.0.3
 info:
   title: API de Cuentas Bancarias
-  version: "" # LAB: sustituir por 1.0.0
+  version: 1.0.0
   description: API educativa para consultar cuentas bancarias ficticias. edit
   contact:
     name: Equipo API
