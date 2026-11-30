@@ -1,3 +1,4 @@
+version: "1.0.0"
 openapi: 3.0.3
 info:
   title: API de Cuentas Bancarias
@@ -13,7 +14,7 @@ paths:
     get:
       tags: [Cuentas]
       summary: Consultar cuentas de un cliente
-      # LAB: descomentar operationId: listarCuentasCliente
+      operationId: listarCuentasCliente
       parameters:
         - name: cliente-id
           in: path
